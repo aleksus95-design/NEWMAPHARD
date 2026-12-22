@@ -1,5 +1,6 @@
 # NEWMAPHARD
 
-Карта HARD PvE: копия текущей карты PvE из south-pve-r70.2-r9-182282.
-Адрес: 185.207.214.205:7002. Базовые моды: PvEHARD. Общий SCUM.exe: NEWEXEMW, SHA256 08492227b0717d5b0bc6efa83e03f91f7a1ffea4a80873f5f2b8137cf77acdb9.
-Установка через [актуальную версию MIDWAY](https://github.com/aleksus95-design/updaterwild/releases/latest).
+Карта South для HARD PvE: [актуальный релиз](https://github.com/aleksus95-design/NEWMAPHARD/releases/latest).
+Адрес: 185.207.214.205:7002. Базовые моды: [PvEHARD](https://github.com/aleksus95-design/PvEHARD/releases/latest). Общий SCUM.exe и его контрольная сумма SHA-256: [NEWEXEMW](https://github.com/aleksus95-design/NEWEXEMW/releases/latest).
+
+Для установки и обновления выберите HARD PvE и запуск с картой South в [актуальной версии MIDWAY](https://github.com/aleksus95-design/updaterwild/releases/latest). Лаунчер проверяет совместимость карты и SCUM.exe.
